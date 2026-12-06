@@ -1,27 +1,26 @@
-# business-intelligence-portfolio
-Portfolio of Business Intelligence, Data Analytics, Process Automation and AI Integration projects.
 # Bruno Martins
+
 ## Business Intelligence | Data Analytics | Process Automation
 
-Professional transitioning into Business Intelligence and Process Automation.
+Revenue Management professional building expertise in Business Intelligence, Data Analytics and Process Automation.
 
-### About me
-I have experience in Revenue Management, business operations,
-performance indicators, reporting and enterprise systems.
+### About Me
 
-I am currently developing technical skills in data analytics,
-business intelligence and process automation.
+I have professional experience in Revenue Management, business operations, performance indicators, reporting and enterprise systems.
 
-### Currently learning
+My goal is to combine business knowledge with data analytics, automation and artificial intelligence to develop practical business solutions.
+
+### Currently Learning
 - Power BI
 - Power Query
 - SQL
 - DAX
 - n8n
-- AI integrations and APIs
+- APIs and AI Integrations
 
 ### Portfolio Projects
-Projects will be published here as they are developed.
+
+Practical projects will be published here as they are developed.
 
 ### Languages
 - Portuguese
@@ -29,4 +28,4 @@ Projects will be published here as they are developed.
 - English
 
 ### Contact
-- LinkedIn: Coming soon
+LinkedIn: To be added
